@@ -1,8 +1,8 @@
 {
-  "version": "0.17.0",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "7dfedc1891e96b98b741882e50bf02b3ee1282a46a8bb64da639e54b6e638096",
-  "signature": "OLIzVDzSJno69C3PTq84KjIx80O969vhAZmJQjKEBnkyNTY162fFatNaUM1Owhe9uu+HdWVQFGN0iB6PuBvWBQ==",
-  "notes": "TCC Website 0.17.0: a repeating event's page shows its dates\n\nOwner's choice B of docs/mockups/event-next-dates-directions.html. In the\nbanner beside the graphic, under the day, an event that repeats shows the\nteal \"Every Wednesday\" line (same words as the event cards) and the dates\nthe website knows about as small buttons, at most six; the date being\nviewed is outlined in teal. Printed by [tcc_event_facts], so the Divi\nlayout is unchanged. Help tab, AI prompts and a new test; 266 pass on PHP\n8.3 and 7.4.",
-  "date": "2026-11-29T03:03:24Z"
+  "version": "0.17.1",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.1/tcc-site-features/tcc-site-features.zip",
+  "sha256": "1841854494095a5979072fadb5717360f520fd3f26ce7ef848564f9dfb55af2d",
+  "signature": "F5b/x76FjrsskM8r5OJF68CGE+hsVOxE+pZYmLo2hymmuJULrK4/TaOYiCrSnwTxDtjsjs8QUlni30Q0FZTwDA==",
+  "notes": "TCC Website 0.17.1: shorter date buttons on a repeating event, with the year when needed\n\nFamily Sunday's buttons reached into 2028, where \"Sun, Jan 31\" and\n\"Sun, Jan 30\" looked alike, and on a phone each button took a line.\nButtons now read \"Nov 29\" or \"Jan 31, 2027\" (no weekday; the line above\nsays which day), with the whole date for screen readers.",
+  "date": "2026-11-29T03:23:34Z"
 }
