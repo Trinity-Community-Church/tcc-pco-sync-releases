@@ -1,8 +1,8 @@
 {
-  "version": "0.17.2",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.2/tcc-site-features/tcc-site-features.zip",
-  "sha256": "6ffd39c9c583eb5e1ee4d09ae74aed9f43e921d14567cd30b24aee4399121bb1",
-  "signature": "Dsr1RJIFztEmsUwn1N03A1FlVxCwB39MJEdkgSh5WhbuS020sa4ixU8VhfBfTY5u9IbrbN32/FMRb+ycXxowDA==",
-  "notes": "TCC Website 0.17.2: two date buttons to a row on a phone\n\nOn a phone, Family Sunday's buttons with a year (\"Jan 31, 2027\") were\ntoo wide for two to fit in the space beside the icon, so they made a\ncolumn. At 767px and narrower the dates now sit in two even columns\nacross the whole panel, centred and a little taller.",
-  "date": "2026-11-29T11:43:01Z"
+  "version": "0.17.3",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.3/tcc-site-features/tcc-site-features.zip",
+  "sha256": "d363bf4ebdfe65e47cc4214ef47b1853090d28108661d770efc0fd9f98d24063",
+  "signature": "+6kY1sOY5iFtNmYQmVHsELoK6osomHEuZd+sEaBOrJpulknUY9oT5n0+6tgUST4fE9JJX23U5jNGmrHdTObPAw==",
+  "notes": "TCC Website 0.17.3: an event card's date line wraps between whole parts\n\nOn narrow cards the date line (\"Wed, Nov 11 · All Day\", \"Sun, Nov 29 ·\n10:00 AM - 11:45 AM\") broke at any space, leaving \"Day\", \"AM\" or \"PM\"\nalone on a line. [tcc_event_day] and [tcc_event_time] now join the parts\nthat belong together with no-break spaces: a month and its day number, a\ntime and its AM/PM, \"All Day\", and the dash with the time before it. The\nline can still wrap, but only between whole parts.\n\nHelp tab and AI notes updated; new tests in\nzzzz-event-day-time-together.php (268 pass).",
+  "date": "2026-11-29T16:21:50Z"
 }
