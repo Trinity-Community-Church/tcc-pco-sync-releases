@@ -1,8 +1,8 @@
 {
-  "version": "0.17.1",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.1/tcc-site-features/tcc-site-features.zip",
-  "sha256": "1841854494095a5979072fadb5717360f520fd3f26ce7ef848564f9dfb55af2d",
-  "signature": "F5b/x76FjrsskM8r5OJF68CGE+hsVOxE+pZYmLo2hymmuJULrK4/TaOYiCrSnwTxDtjsjs8QUlni30Q0FZTwDA==",
-  "notes": "TCC Website 0.17.1: shorter date buttons on a repeating event, with the year when needed\n\nFamily Sunday's buttons reached into 2028, where \"Sun, Jan 31\" and\n\"Sun, Jan 30\" looked alike, and on a phone each button took a line.\nButtons now read \"Nov 29\" or \"Jan 31, 2027\" (no weekday; the line above\nsays which day), with the whole date for screen readers.",
-  "date": "2026-11-29T03:23:34Z"
+  "version": "0.17.2",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.2/tcc-site-features/tcc-site-features.zip",
+  "sha256": "6ffd39c9c583eb5e1ee4d09ae74aed9f43e921d14567cd30b24aee4399121bb1",
+  "signature": "Dsr1RJIFztEmsUwn1N03A1FlVxCwB39MJEdkgSh5WhbuS020sa4ixU8VhfBfTY5u9IbrbN32/FMRb+ycXxowDA==",
+  "notes": "TCC Website 0.17.2: two date buttons to a row on a phone\n\nOn a phone, Family Sunday's buttons with a year (\"Jan 31, 2027\") were\ntoo wide for two to fit in the space beside the icon, so they made a\ncolumn. At 767px and narrower the dates now sit in two even columns\nacross the whole panel, centred and a little taller.",
+  "date": "2026-11-29T11:43:01Z"
 }
