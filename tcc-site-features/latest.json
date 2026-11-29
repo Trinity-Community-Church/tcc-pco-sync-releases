@@ -1,8 +1,8 @@
 {
-  "version": "0.15.0",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.15.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "54a79e560df0b1b08cb536096538ca88e6ba6c2c40b7b337e5f1cdf7f70e4597",
-  "signature": "b82Jcbs7ycqZoeVIob49yPplbevGPxbr8bGFZ12UWlJ6Wo7AeEVLowEFSUU9zMOiM6Pl+DUTPA1+iyZgSLlSCg==",
-  "notes": "TCC Website 0.15.0: Events 12 months ahead; search reads what visitors see and says why\n\n- Events page: the list behind it looks 12 months ahead (was 6), set in\n  one place, tcc_upcoming_months_ahead(); the Month menu and the \"nothing\n  coming up\" sentence follow it.\n- Search: a page's text is matched against the words a visitor can see\n  (hidden field _tcc_search_text, worked out on save and filled in for\n  older items on admin page views), not Divi's saved settings, so layer\n  names, colours and link addresses no longer find pages.\n- Search: a result whose title lacks the searched words says where they\n  were found (\"Speaker:\", \"From the sermon notes:\", \"On the page:\") with\n  a few words from there, the words in bold.\n- Sermon-only search (post_type=post) on the new search page, reached\n  from \"Search the full sermon notes for ...\" under the Sermons page's\n  search box; a sermon card found by something other than its title says\n  what matched.\n- The search's \"jobs, employment, careers\" words removed with the job\n  openings.\n- Help tab, AI prompts and uninstall.php updated; new tests in\n  search-page-text.php; 260 pass on PHP 8.3 and 7.4.\n\nNotes: \"partners\" wording, sign-ins lowered to Contributor, Men's Thanks\nmade a draft, job openings removed, 50 Years touches (all on staging), and\nthe revised speaker, book and topic pages mock-up.",
-  "date": "2026-11-29T02:15:23Z"
+  "version": "0.16.0",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.16.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "62197d56a0014c8626eb210289ca419e587f6f117624ba5a4514b7afe33aa5f3",
+  "signature": "l/ZKnWX4XOmDgk3oI0UCtJwOoQNPb9vsICBSwwmcZXYXl+h7FH6iWzoLp+DlgiUWMR0tFkCMSHUEt5uWF9+oCg==",
+  "notes": "TCC Website 0.16.0: the Sermons page's Matched line skips what the card already shows\n\nOn staging (0.15.0) a card found by its speaker said \"Matched: Speaker:\nKelly Kinder\" under a card that already names Kelly Kinder, and on the\ncards Divi draws the line sat left of the title. Now the line only names\na book, a topic or the description, and copies the title layer's padding\nand margins. Still 0.16.0 (not yet published).",
+  "date": "2026-11-29T02:28:46Z"
 }
