@@ -1,8 +1,8 @@
 {
-  "version": "0.17.4",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.4/tcc-site-features/tcc-site-features.zip",
-  "sha256": "a7eb983c541bd88985b869199f8a3a064f081e14d2f05843cb30dbfc5e845133",
-  "signature": "vj+XF+Wo9aleRs2QUDPtL2cwEd2giyAaKyvtXAqX/hXIBuCdKd98+1ea+75mG+rlbhKP0Wxc0TfoyU1xNySRDg==",
-  "notes": "TCC Website 0.17.4: a repeating event's date buttons can be switched off\n\nAn event page for a repeating event (Family Sunday, say) shows buttons\nunder the day for its other dates. A new tick, \"Other dates of a\nrepeating event\", under \"Show on the event page\" in the event's\n\"Planning Center and registration\" box hides them; the \"Every ...\" line\nstill shows. Leave \"Use the choices in this box for the other upcoming\ndates too\" ticked and one untick covers every date of the event. The\nsame tick on the Planning Center Settings tab sets the default for all\nevents (shown unless unticked).\n\nAlso in this version (from 0.17.3, not published on its own): an event\ncard's date line wraps only between whole parts (\"Wed, Nov 11 ·\" /\n\"All Day\"), never inside \"All Day\" or between a time and its AM/PM.\n\nHelp tab and AI notes updated; 269 tests pass on PHP 8.3 and 7.4.",
-  "date": "2026-11-29T16:29:49Z"
+  "version": "0.17.5",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.5/tcc-site-features/tcc-site-features.zip",
+  "sha256": "fb7189446d2a0671c835caf4186f6331dd90a06c50d1457211737ff19cfb88a7",
+  "signature": "qTs+UdVuda9MRK9c0ofRa1is90MxE9kyznMUFc/epe/UNfbMIncShb2FlSBUjh4gxnVJcE/FKD4F/wQHpsucCA==",
+  "notes": "TCC Website 0.17.5: Help text for repeating events made on the website\n\nThe Help tab now explains how to hide the date buttons on a repeating event\nthat was made on the website, such as Family Sunday. All its dates are one\nevent, so one untick of \"Other dates of a repeating event\" covers every date.\nWhen you press Update, the calendar asks which dates to change: choose\n\"All events\". (The Help used to say each date had its own tick.) Nothing else\nchanged.",
+  "date": "2026-11-29T20:12:15Z"
 }
