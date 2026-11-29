@@ -1,8 +1,8 @@
 {
-  "version": "0.14.8",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.14.8/tcc-site-features/tcc-site-features.zip",
-  "sha256": "b49e0d684bff3b0d72826b8970c86f8c8061f00962ec5af84519fa662ff5a1e0",
-  "signature": "QCq34OeRqx19HU88Agh6+BfMwS+w/BtaPBHXP4W2ZC4+a6izsOLPqC1bRRcxG8JToLba7xBwEyZxxB17pBGGDQ==",
-  "notes": "TCC Website 0.14.8: the main part of each page is marked for screen readers\n\n- New feature \"Main part of each page marked for screen readers\": adds\n  role=\"main\" to Divi's main-content box (between the header and the\n  footer) on every page a visitor sees, so screen readers can jump past\n  the header and menu. Nothing on the page looks different. Fixes\n  PageSpeed's \"Document does not have a main landmark\".\n- It leaves a page alone that has no such box or already has a main part,\n  and never runs in the admin or the Divi editor.\n- Help tab, AI prompts, notes and rollback steps updated. New test file;\n  254 tests pass on PHP 8.3.",
-  "date": "2026-11-26T04:00:07Z"
+  "version": "0.15.0",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.15.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "54a79e560df0b1b08cb536096538ca88e6ba6c2c40b7b337e5f1cdf7f70e4597",
+  "signature": "b82Jcbs7ycqZoeVIob49yPplbevGPxbr8bGFZ12UWlJ6Wo7AeEVLowEFSUU9zMOiM6Pl+DUTPA1+iyZgSLlSCg==",
+  "notes": "TCC Website 0.15.0: Events 12 months ahead; search reads what visitors see and says why\n\n- Events page: the list behind it looks 12 months ahead (was 6), set in\n  one place, tcc_upcoming_months_ahead(); the Month menu and the \"nothing\n  coming up\" sentence follow it.\n- Search: a page's text is matched against the words a visitor can see\n  (hidden field _tcc_search_text, worked out on save and filled in for\n  older items on admin page views), not Divi's saved settings, so layer\n  names, colours and link addresses no longer find pages.\n- Search: a result whose title lacks the searched words says where they\n  were found (\"Speaker:\", \"From the sermon notes:\", \"On the page:\") with\n  a few words from there, the words in bold.\n- Sermon-only search (post_type=post) on the new search page, reached\n  from \"Search the full sermon notes for ...\" under the Sermons page's\n  search box; a sermon card found by something other than its title says\n  what matched.\n- The search's \"jobs, employment, careers\" words removed with the job\n  openings.\n- Help tab, AI prompts and uninstall.php updated; new tests in\n  search-page-text.php; 260 pass on PHP 8.3 and 7.4.\n\nNotes: \"partners\" wording, sign-ins lowered to Contributor, Men's Thanks\nmade a draft, job openings removed, 50 Years touches (all on staging), and\nthe revised speaker, book and topic pages mock-up.",
+  "date": "2026-11-29T02:15:23Z"
 }
