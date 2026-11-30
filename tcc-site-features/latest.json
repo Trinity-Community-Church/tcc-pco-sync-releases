@@ -1,8 +1,8 @@
 {
-  "version": "0.17.6",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.6/tcc-site-features/tcc-site-features.zip",
-  "sha256": "e17d2775172d6375f80df52968f76a37899340faa005d8dca88327d2003cd67d",
-  "signature": "VLpAAN2AokU1o5nVUeFDa0/cIuw/LPtSVQPC/LCRJTgpBp2mUaIXTB/u2XbNsiMFAwbQ4+RSwGGmcv7ZFoauDQ==",
-  "notes": "TCC Website 0.17.6: search page fixes\n\nThe bottom of a search results page no longer shows a note and code as\ntext, and the \"Show the first 30\" buttons work again. Divi reads a page's\nshort codes twice, and a note in the search script named its own short\ncode, so a second copy of the results went inside the script and broke\nit. The Events filter bar had the same weak spot (a hidden second bar).\nWhat the search prints is now made safe from that second reading, and\nstyles and scripts printed inside a page leave their notes out.\n\nThe \"On the page:\" line no longer shows settings such as colours and\nlibrary numbers (from the Content Toggle on 50 Years), and the Sermons\npage is no longer matched by the old placeholder text it keeps but never\nshows. Every page's search words are worked out again once, a hundred\nat a time, while someone uses the WordPress admin.\n\nA top result with no picture of its own now shows the church's default\ngraphic instead of an empty grey box.",
-  "date": "2026-11-30T02:49:34Z"
+  "version": "0.17.7",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.17.7/tcc-site-features/tcc-site-features.zip",
+  "sha256": "202cf499c43c1956ea93c8a21d35ec5790ade6bad77d3aa4a97f209245c1d5a4",
+  "signature": "VEcXqwdngyEYIbh9I0lZ+WdwdlGXd5Zq8xJInUxrN2Q+DavU/S+U2iJGOI1AeZ7MCXrwYoBJEUI7NL4RDbwyAQ==",
+  "notes": "TCC Website 0.17.7: search page on a phone\n\nTop results cards keep their pictures' 16:9 shape on narrow screens\n(beside the words up to 800px, full width above them from 600px), so\nwide graphics are no longer cut off. Sermon rows get the class\ntcc-s-row-pic and, from 600px, put the picture above the words with\nthe arrow beside it, so the words use the whole width.",
+  "date": "2026-11-30T04:59:57Z"
 }
