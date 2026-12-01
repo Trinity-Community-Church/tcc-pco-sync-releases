@@ -1,8 +1,8 @@
 {
-  "version": "0.18.1",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.1/tcc-site-features/tcc-site-features.zip",
-  "sha256": "34c5fa5e543ec9d607085fc6900871fd24712303efa75f0de4d0babffab52eba",
-  "signature": "zpnSqMk052rkykPJU0kPnofNQ83eBUpePA/aSF8qsID7vHHEElTHiACOOixcfJA82Tqgaz8blfJMW+xWoRA3Dg==",
-  "notes": "Tests: expect 0.18.1, and check a sermon's back link says Sermons\n\nThe 0.18.1 release run stopped at the tests that pin the version number.\n322 tests pass in Playground on the Mac.",
-  "date": "2026-12-01T15:24:50Z"
+  "version": "0.18.2",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.2/tcc-site-features/tcc-site-features.zip",
+  "sha256": "59c769ea0c8f7108db73a932e4a8c26886c19ac8440da1013f9b837a772e3282",
+  "signature": "aVvJDt6fD4WYrmiG1vmPPKU3UuS/5SgbEHRIw6JwqXbDch7COa/A97jMLRgQy1+4sbWNigYBjxmRkXCI3jEzBw==",
+  "notes": "TCC Website 0.18.2: events over several days show their first and last day\n\n- An event that runs over several days now shows both days on its card,\n  for example \"Nov 11 - Dec 10\", in the Events menu, on the home page, on\n  the Events page and in search results. Before, it showed only its first\n  day, so an event still running (like Stockings of Love) looked over.\n- 0.18.1 fixed the link above the title on sermon and series pages: it\n  says \"Sermons\" again and goes to the Sermons page.",
+  "date": "2026-12-01T15:57:34Z"
 }
