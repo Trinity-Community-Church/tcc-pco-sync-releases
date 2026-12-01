@@ -1,8 +1,8 @@
 {
-  "version": "0.18.2",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.2/tcc-site-features/tcc-site-features.zip",
-  "sha256": "59c769ea0c8f7108db73a932e4a8c26886c19ac8440da1013f9b837a772e3282",
-  "signature": "aVvJDt6fD4WYrmiG1vmPPKU3UuS/5SgbEHRIw6JwqXbDch7COa/A97jMLRgQy1+4sbWNigYBjxmRkXCI3jEzBw==",
-  "notes": "TCC Website 0.18.2: events over several days show their first and last day\n\n- An event that runs over several days now shows both days on its card,\n  for example \"Nov 11 - Dec 10\", in the Events menu, on the home page, on\n  the Events page and in search results. Before, it showed only its first\n  day, so an event still running (like Stockings of Love) looked over.\n- 0.18.1 fixed the link above the title on sermon and series pages: it\n  says \"Sermons\" again and goes to the Sermons page.",
-  "date": "2026-12-01T15:57:34Z"
+  "version": "0.18.3",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.3/tcc-site-features/tcc-site-features.zip",
+  "sha256": "95f649f633518e42c69e13310746396e89ed49f0a7c08c0ddce6f953c3f27d58",
+  "signature": "KsytrGF8EDZt+T67nE4Ver2jS9Ddncd69AYliSt62l8EuTushqcD6jqpJdcVLOzTk/NcqBugB2mMfl9loRj5Bg==",
+  "notes": "TCC Website 0.18.3: event content lines up on the left; search dates fit a phone\n\n- Anything added to one event in the Divi editor (the \"This event only\" box under\n  About this event) now fills the column and starts at its left edge. Before, Divi\n  put it in a row 80% wide in the middle, so new text and buttons came out indented\n  and centred.\n- Search results show an event over several days as \"Nov 11 - Dec 10 · All Day\"\n  and keep \"Nov 11\" and \"All Day\" together, so it no longer breaks over three lines\n  on a phone.",
+  "date": "2026-12-01T22:27:18Z"
 }
