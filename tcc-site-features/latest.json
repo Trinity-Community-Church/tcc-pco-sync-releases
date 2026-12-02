@@ -1,8 +1,8 @@
 {
-  "version": "0.18.4",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.4/tcc-site-features/tcc-site-features.zip",
-  "sha256": "adb4cfc81cf10796cb87fb91d560490411a997279076c4feefea76c3cab64673",
-  "signature": "4EzEhDFm75y1Jt8iHdlhtJV2Otsz0du5EStRU4wm7SaHwAFeZmRC2/Q1WA057ExLPsbXW4LJcCVEdErCvGbDDQ==",
-  "notes": "TCC Website 0.18.4: Help explains the safe way to add to one event\n\nThe Help tab's steps for adding a button, picture or text to one event now go\nthrough Layers to the event's own column (the settings path starts with Page),\nand warn that the dark + under the teal box adds to the shared template.",
-  "date": "2026-12-02T02:22:48Z"
+  "version": "0.18.5",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.5/tcc-site-features/tcc-site-features.zip",
+  "sha256": "a888593fa59bbc0228ae42b04d25caf6d3095bcd68ff000d81d3d15850f21d3f",
+  "signature": "VxI71+FwV7ENt5c4DHlWRWyj2OmIgqI5o9qhrIRVE0MXlC8jQZoeFAmB3Z+sI9SaBJKfijOLNt9gQhnafTveDQ==",
+  "notes": "TCC Website 0.18.5: updates come from the church's new GitHub address\n\nThe releases repository moved to Trinity-Community-Church. The plugin now\nlooks for new versions there, and still accepts a download from the old\ntccknox address (every download is signature-checked either way), so the\nsites on 0.18.4 can install this version. Docs and notes name the new\naddresses.",
+  "date": "2026-12-02T03:21:12Z"
 }
