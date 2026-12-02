@@ -1,8 +1,8 @@
 {
-  "version": "0.18.5",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.5/tcc-site-features/tcc-site-features.zip",
-  "sha256": "a888593fa59bbc0228ae42b04d25caf6d3095bcd68ff000d81d3d15850f21d3f",
-  "signature": "VxI71+FwV7ENt5c4DHlWRWyj2OmIgqI5o9qhrIRVE0MXlC8jQZoeFAmB3Z+sI9SaBJKfijOLNt9gQhnafTveDQ==",
-  "notes": "TCC Website 0.18.5: updates come from the church's new GitHub address\n\nThe releases repository moved to Trinity-Community-Church. The plugin now\nlooks for new versions there, and still accepts a download from the old\ntccknox address (every download is signature-checked either way), so the\nsites on 0.18.4 can install this version. Docs and notes name the new\naddresses.",
-  "date": "2026-12-02T03:21:12Z"
+  "version": "0.18.6",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.18.6/tcc-site-features/tcc-site-features.zip",
+  "sha256": "c26137a2891499ea7c2ccec339d12223754ca57303f5522bd29068158be98ab6",
+  "signature": "jVbFdurlqoL3ZhijhwpVjIx2n6YtIOKxP9SNmHQYg6qpivVhIlL0IXA2MOO1J4JbORsHvgLJkIlnqOB6XvXzCQ==",
+  "notes": "TCC Website 0.18.6: the phone header no longer stacks on three lines\n\nWP Rocket now leaves a page's own Divi styles alone when Divi links them as a file, as it already did when they are inside the page.",
+  "date": "2026-12-02T19:53:50Z"
 }
