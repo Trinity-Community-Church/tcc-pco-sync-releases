@@ -1,8 +1,8 @@
 {
-  "version": "0.18.3",
-  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.3/tcc-site-features/tcc-site-features.zip",
-  "sha256": "95f649f633518e42c69e13310746396e89ed49f0a7c08c0ddce6f953c3f27d58",
-  "signature": "KsytrGF8EDZt+T67nE4Ver2jS9Ddncd69AYliSt62l8EuTushqcD6jqpJdcVLOzTk/NcqBugB2mMfl9loRj5Bg==",
-  "notes": "TCC Website 0.18.3: event content lines up on the left; search dates fit a phone\n\n- Anything added to one event in the Divi editor (the \"This event only\" box under\n  About this event) now fills the column and starts at its left edge. Before, Divi\n  put it in a row 80% wide in the middle, so new text and buttons came out indented\n  and centred.\n- Search results show an event over several days as \"Nov 11 - Dec 10 · All Day\"\n  and keep \"Nov 11\" and \"All Day\" together, so it no longer breaks over three lines\n  on a phone.",
-  "date": "2026-12-01T22:27:18Z"
+  "version": "0.18.4",
+  "download": "https://raw.githubusercontent.com/tccknox/tcc-pco-sync-releases/site-features-v0.18.4/tcc-site-features/tcc-site-features.zip",
+  "sha256": "adb4cfc81cf10796cb87fb91d560490411a997279076c4feefea76c3cab64673",
+  "signature": "4EzEhDFm75y1Jt8iHdlhtJV2Otsz0du5EStRU4wm7SaHwAFeZmRC2/Q1WA057ExLPsbXW4LJcCVEdErCvGbDDQ==",
+  "notes": "TCC Website 0.18.4: Help explains the safe way to add to one event\n\nThe Help tab's steps for adding a button, picture or text to one event now go\nthrough Layers to the event's own column (the settings path starts with Page),\nand warn that the dark + under the teal box adds to the shared template.",
+  "date": "2026-12-02T02:22:48Z"
 }
