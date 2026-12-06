@@ -1,8 +1,8 @@
 {
-  "version": "0.18.6",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.18.6/tcc-site-features/tcc-site-features.zip",
-  "sha256": "c26137a2891499ea7c2ccec339d12223754ca57303f5522bd29068158be98ab6",
-  "signature": "jVbFdurlqoL3ZhijhwpVjIx2n6YtIOKxP9SNmHQYg6qpivVhIlL0IXA2MOO1J4JbORsHvgLJkIlnqOB6XvXzCQ==",
-  "notes": "TCC Website 0.18.6: the phone header no longer stacks on three lines\n\nWP Rocket now leaves a page's own Divi styles alone when Divi links them as a file, as it already did when they are inside the page.",
-  "date": "2026-12-02T19:53:50Z"
+  "version": "0.19.0",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.19.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "f6dcaaa360fd4595a7be52566845d8839db95b66887a501415dd1992f932e8af",
+  "signature": "UnXg5Yw3RnUA58Sbw0HpglLs0EknUcWdjUqzdVsq1jKJBxDcX9H4zMO3EbkNvse4dplkrxOw7vOe6A/jPfY1DQ==",
+  "notes": "TCC Website 0.19.0: event rooms use the named colours; Help's Snippets lines up to date",
+  "date": "2026-12-06T04:54:48Z"
 }
