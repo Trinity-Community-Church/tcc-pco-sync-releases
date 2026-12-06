@@ -1,8 +1,8 @@
 {
-  "version": "0.19.0",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.19.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "f6dcaaa360fd4595a7be52566845d8839db95b66887a501415dd1992f932e8af",
-  "signature": "UnXg5Yw3RnUA58Sbw0HpglLs0EknUcWdjUqzdVsq1jKJBxDcX9H4zMO3EbkNvse4dplkrxOw7vOe6A/jPfY1DQ==",
-  "notes": "TCC Website 0.19.0: event rooms use the named colours; Help's Snippets lines up to date",
-  "date": "2026-12-06T04:54:48Z"
+  "version": "0.19.1",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.19.1/tcc-site-features/tcc-site-features.zip",
+  "sha256": "d9734209694013d18a4b829c86c563b66c46cb613e51d7fa2222b1f4484ece21",
+  "signature": "4e+fikQZcYZyPkiSSxK/dgKHNoObkjhicqUEGexX9mgt3RxEXOjA2r8ylPiJrOE6jkyJcsQOg2GQFp/bPEl2DQ==",
+  "notes": "TCC Website 0.19.1: one Tab stop for each menu link; the main menu's three colours follow Divi\n\nMain menu helpers: Divi made every clickable row and card in the menu a\nTab stop on top of the links inside it, so Tab stopped two or three times\non one link. Those layers and a link row's picture link now leave the Tab\norder; the title link (or the card's button) is the one stop. Event cards\nwith no link keep their stop. A MutationObserver puts it right when Divi's\nscript adds the attributes later.\n\nColours: --tcc-teal-tint, --tcc-menu-text and --tcc-menu-soft added and\nlinked to Divi's Teal tint, Menu text and Menu soft text, so the Global\nHeader's menu CSS can use the named colours. Help, AI notes and tests\nupdated.",
+  "date": "2026-12-06T05:25:00Z"
 }
