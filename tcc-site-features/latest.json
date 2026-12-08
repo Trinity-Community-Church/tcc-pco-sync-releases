@@ -1,8 +1,8 @@
 {
-  "version": "0.20.0",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.20.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "8f7c07a7130970d88efc9992b548f56d6832bb93f2b2c88ed0ad6a42fd83f887",
-  "signature": "DC+Jp+vAzCBuHB4CiGtvyXops/jDoE+mWROk3tICq+BrSPDp5f06FM12Cw5PxI9678KASr70odHbQ3h+dOskCg==",
-  "notes": "Merge remote-tracking branch 'origin/main' into divi5-native-first",
-  "date": "2026-12-08T04:42:00Z"
+  "version": "0.20.1",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.20.1/tcc-site-features/tcc-site-features.zip",
+  "sha256": "94299de883f9f088c478ac39cc1057f88ef4da1ef6ff84fb39f9f65ea62e985c",
+  "signature": "YquLhNATtiktHnOvQ/t6G0SlowJnq3DGY0cQo8C4RcEQsD5CS9QipmPIMAmZqCFpkYjlo1eX1ww9FUFJFP/6CA==",
+  "notes": "TCC Website 0.20.1: Missions map places as typed, website rows, a short list box on phones\n\nPlaces read exactly as typed, without \"Somewhere in\". Each website in an\nopen entry is a white row to press, with the site's address under its\nwords. On phones the map is no longer pinned; the list is a short box\nunder it that scrolls by itself.",
+  "date": "2026-12-08T05:13:28Z"
 }
