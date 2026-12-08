@@ -1,8 +1,8 @@
 {
-  "version": "0.20.1",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.20.1/tcc-site-features/tcc-site-features.zip",
-  "sha256": "94299de883f9f088c478ac39cc1057f88ef4da1ef6ff84fb39f9f65ea62e985c",
-  "signature": "YquLhNATtiktHnOvQ/t6G0SlowJnq3DGY0cQo8C4RcEQsD5CS9QipmPIMAmZqCFpkYjlo1eX1ww9FUFJFP/6CA==",
-  "notes": "TCC Website 0.20.1: Missions map places as typed, website rows, a short list box on phones\n\nPlaces read exactly as typed, without \"Somewhere in\". Each website in an\nopen entry is a white row to press, with the site's address under its\nwords. On phones the map is no longer pinned; the list is a short box\nunder it that scrolls by itself.",
-  "date": "2026-12-08T05:13:28Z"
+  "version": "0.20.2",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.20.2/tcc-site-features/tcc-site-features.zip",
+  "sha256": "3baa18616b43dcf16a5bd44dcd63b3ae0116a5823681a47f62863d2afcb4892a",
+  "signature": "IE2LP3/IQ6A18nIDs+3fFbPrPC0lyiNYS3y8gIttmzdzeNPRrpa2NABEky5yCRqRYBO6rmOYr0NOU7FAcjXwCA==",
+  "notes": "TCC Website 0.20.2: Missions map test and polish pass\n\nPinch, double-click and trackpad zoom; focus kept on pins; screen-reader line;\nnames with apostrophes; older Safari; drawing retries; Code tab edits keep the\nmap's files; lighter cache resets; no-script fallback; narrow phones.\nEdit screen: coloured pins, bare website addresses save, level memory,\nunsaved-changes warning, 12-place limit, stale search message.",
+  "date": "2026-12-08T05:45:52Z"
 }
