@@ -1,8 +1,8 @@
 {
-  "version": "0.21.1",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.1/tcc-site-features/tcc-site-features.zip",
-  "sha256": "f59bf2e761cbd7763da8d9891dc705088ac429d5aa94d9f9aadadb893b191f01",
-  "signature": "5pbnydMk09ZSMF8iMzjkmWlZttbY3CsSeVgvah3oN1Mraf32BFC+moLovIsE9eJcK/mjL1NRZ9gbUNIcWnzaBg==",
-  "notes": "TCC Website 0.21.1: repeating events save their dates straight away\n\nConverting an event to one event with many dates now works outside the editor:\nEvents Calendar rebuilds the dates as soon as they are saved, from the dates\nthemselves, instead of at the end of the page load from the form that was posted.",
-  "date": "2026-12-08T20:08:03Z"
+  "version": "0.21.2",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.2/tcc-site-features/tcc-site-features.zip",
+  "sha256": "b4387c36be931a6462a5a256557fcbae80b40497522b53bacd6be480a7f92311",
+  "signature": "MC2NKYr++aY/Gr/LKDqGoZLOO0nE0RwR3DhKBIVlegHk6BuYZJnIRvEVle66bY8ENmpmckMtRPcC1BurP3wtDA==",
+  "notes": "TCC Website 0.21.2: putting a repeating event back keeps the usual number of date pages\n\nPut the separate dates back now gives the kept page the date it had before Convert,\nand makes only the usual number of upcoming date pages, not one for every date\nthat one-event mode had read.",
+  "date": "2026-12-08T21:03:28Z"
 }
