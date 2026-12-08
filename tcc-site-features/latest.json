@@ -1,8 +1,8 @@
 {
-  "version": "0.21.0",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "eaf60e1aa510c3f41323d06ff57fbf0e3c26d506c0ba4a6dc03a23c214edb50d",
-  "signature": "ckhGxEudytfhW/qkvKu4wUXerxv44YbK211G1JCEzJ/l05Oii7t+hJcUbs/PZJaXBfPA04ZiRmM5lC3Wtz5dBg==",
-  "notes": "TCC Website 0.21.0: repeating Planning Center events as one event with many dates\n\nHelp section and AI prompts for the new mode, working notes, version 0.21.0.\nThe Planning Center screen test now accepts any spelling of & in a link.",
-  "date": "2026-12-08T19:46:54Z"
+  "version": "0.21.1",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.1/tcc-site-features/tcc-site-features.zip",
+  "sha256": "f59bf2e761cbd7763da8d9891dc705088ac429d5aa94d9f9aadadb893b191f01",
+  "signature": "5pbnydMk09ZSMF8iMzjkmWlZttbY3CsSeVgvah3oN1Mraf32BFC+moLovIsE9eJcK/mjL1NRZ9gbUNIcWnzaBg==",
+  "notes": "TCC Website 0.21.1: repeating events save their dates straight away\n\nConverting an event to one event with many dates now works outside the editor:\nEvents Calendar rebuilds the dates as soon as they are saved, from the dates\nthemselves, instead of at the end of the page load from the form that was posted.",
+  "date": "2026-12-08T20:08:03Z"
 }
