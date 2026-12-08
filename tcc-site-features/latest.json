@@ -1,8 +1,8 @@
 {
-  "version": "0.20.2",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.20.2/tcc-site-features/tcc-site-features.zip",
-  "sha256": "3baa18616b43dcf16a5bd44dcd63b3ae0116a5823681a47f62863d2afcb4892a",
-  "signature": "IE2LP3/IQ6A18nIDs+3fFbPrPC0lyiNYS3y8gIttmzdzeNPRrpa2NABEky5yCRqRYBO6rmOYr0NOU7FAcjXwCA==",
-  "notes": "TCC Website 0.20.2: Missions map test and polish pass\n\nPinch, double-click and trackpad zoom; focus kept on pins; screen-reader line;\nnames with apostrophes; older Safari; drawing retries; Code tab edits keep the\nmap's files; lighter cache resets; no-script fallback; narrow phones.\nEdit screen: coloured pins, bare website addresses save, level memory,\nunsaved-changes warning, 12-place limit, stale search message.",
-  "date": "2026-12-08T05:45:52Z"
+  "version": "0.21.0",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "eaf60e1aa510c3f41323d06ff57fbf0e3c26d506c0ba4a6dc03a23c214edb50d",
+  "signature": "ckhGxEudytfhW/qkvKu4wUXerxv44YbK211G1JCEzJ/l05Oii7t+hJcUbs/PZJaXBfPA04ZiRmM5lC3Wtz5dBg==",
+  "notes": "TCC Website 0.21.0: repeating Planning Center events as one event with many dates\n\nHelp section and AI prompts for the new mode, working notes, version 0.21.0.\nThe Planning Center screen test now accepts any spelling of & in a link.",
+  "date": "2026-12-08T19:46:54Z"
 }
