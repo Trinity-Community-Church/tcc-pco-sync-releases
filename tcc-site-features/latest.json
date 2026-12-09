@@ -1,8 +1,8 @@
 {
-  "version": "0.21.2",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.2/tcc-site-features/tcc-site-features.zip",
-  "sha256": "b4387c36be931a6462a5a256557fcbae80b40497522b53bacd6be480a7f92311",
-  "signature": "MC2NKYr++aY/Gr/LKDqGoZLOO0nE0RwR3DhKBIVlegHk6BuYZJnIRvEVle66bY8ENmpmckMtRPcC1BurP3wtDA==",
-  "notes": "TCC Website 0.21.2: putting a repeating event back keeps the usual number of date pages\n\nPut the separate dates back now gives the kept page the date it had before Convert,\nand makes only the usual number of upcoming date pages, not one for every date\nthat one-event mode had read.",
-  "date": "2026-12-08T21:03:28Z"
+  "version": "0.21.3",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.3/tcc-site-features/tcc-site-features.zip",
+  "sha256": "c04e6df5a5aba095877532b9a37d8e3326a86501e7bb42d61ce6b713a471c6db",
+  "signature": "DV8thED0w7ArtVzcgJsb5n32rZ7kbHiEYN4oVVcWUytvl9BdKmDE2KEwLCKjk0hBWZobEt5bCcNxcw6Xh+yFDQ==",
+  "notes": "TCC Website 0.21.3: Watch Online also shows in a Divi Pixel menu\n\nOn Sunday mornings the main menu helpers now add tccm-live-on to a Pixel Menu\nwith the class tccm-pixel as well as to the white bar (tccm-bar), so its\nWatch Online button turns on by itself. Help tab and AI notes say so.",
+  "date": "2026-12-09T00:34:15Z"
 }
