@@ -1,8 +1,8 @@
 {
-  "version": "0.21.3",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.21.3/tcc-site-features/tcc-site-features.zip",
-  "sha256": "c04e6df5a5aba095877532b9a37d8e3326a86501e7bb42d61ce6b713a471c6db",
-  "signature": "DV8thED0w7ArtVzcgJsb5n32rZ7kbHiEYN4oVVcWUytvl9BdKmDE2KEwLCKjk0hBWZobEt5bCcNxcw6Xh+yFDQ==",
-  "notes": "TCC Website 0.21.3: Watch Online also shows in a Divi Pixel menu\n\nOn Sunday mornings the main menu helpers now add tccm-live-on to a Pixel Menu\nwith the class tccm-pixel as well as to the white bar (tccm-bar), so its\nWatch Online button turns on by itself. Help tab and AI notes say so.",
-  "date": "2026-12-09T00:34:15Z"
+  "version": "0.22.0",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.22.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "35f10f1af41f5db6b0ae489c5cd344a688fce102f9de497fc0a561ed84658a87",
+  "signature": "/OnpUbC/3tVpEQwIcBGQP3BTlCpT7adT5AT9SmFFQgJpGeG5MxhypsZojIvFMUAfac9vOyljZOWE/UywBh1DAw==",
+  "notes": "TCC Website 0.22.0: main menu helpers also work on a Divi Pixel menu\n\nEven drop-down heights, the cursor in the search box after a click, Enter or\nSpace on Search, and one Tab stop per link now also apply to a Pixel Menu with\nthe class tccm-pixel, ahead of swapping the site header to it. The Global\nHeader's menu works as before. Help tab and AI notes updated.",
+  "date": "2026-12-09T01:43:33Z"
 }
