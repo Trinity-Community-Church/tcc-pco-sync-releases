@@ -1,8 +1,8 @@
 {
-  "version": "0.22.0",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.22.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "35f10f1af41f5db6b0ae489c5cd344a688fce102f9de497fc0a561ed84658a87",
-  "signature": "/OnpUbC/3tVpEQwIcBGQP3BTlCpT7adT5AT9SmFFQgJpGeG5MxhypsZojIvFMUAfac9vOyljZOWE/UywBh1DAw==",
-  "notes": "TCC Website 0.22.0: main menu helpers also work on a Divi Pixel menu\n\nEven drop-down heights, the cursor in the search box after a click, Enter or\nSpace on Search, and one Tab stop per link now also apply to a Pixel Menu with\nthe class tccm-pixel, ahead of swapping the site header to it. The Global\nHeader's menu works as before. Help tab and AI notes updated.",
-  "date": "2026-12-09T01:43:33Z"
+  "version": "0.22.1",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.22.1/tcc-site-features/tcc-site-features.zip",
+  "sha256": "4175420df78233c2c5e199a2cd302b647510ba41ef628921c81ff9e813f95110",
+  "signature": "PZyt8gbwWz4XjS5rOTmV3jwJ6sis5eAYcDShKOjU0FT0izyJxIr0IdA5RdcSiIWLyoiyJNzp5JgiWeyUbhCxBw==",
+  "notes": "TCC Website 0.22.1: the computer menu no longer flashes on phones\n\nNew feature \"Phone menu without a flash\". On phones and tablets the page used\nto draw the computer menu for a moment before Divi Pixel's script, at the\nbottom of the page, switched to the phone menu. A tiny script in the page head\nnow makes the same width check and sets the phone layout as soon as the menu\nis read; Divi Pixel's own script still keeps it right when the window changes.\nSwitch it off under TCC Website > Features if it ever causes trouble. Help tab\nand AI notes updated.",
+  "date": "2026-12-17T16:51:39Z"
 }
