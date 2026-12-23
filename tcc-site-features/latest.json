@@ -1,8 +1,8 @@
 {
-  "version": "0.23.0",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.23.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "8d22447ca20bce3bfa7864581e0493ab6c5843442c860abb48be32d2ac2bfd9b",
-  "signature": "W/DxfDPQWUuOGDAivns74LcyF1sZ4z4cY6jGpJv2qbt1nUErwAEzLlTO1B29hDT5H9RIDnrt+KfIUToEP+GeAw==",
-  "notes": "TCC Website 0.23.0: choose whether Planning Center wins when a detail was changed in both places\n\nNew choice under Planning Center > Settings, \"When something is changed on the website\nand in Planning Center\".\n\n- \"Ask me on the Conflicts tab\" is the default and changes nothing.\n- \"Use Planning Center's version\" uses Planning Center's title, start, end, graphic or\n  list of dates when the same detail was changed on the website and in Planning Center,\n  at the next hourly check. Recent changes names what was replaced (the old title or\n  dates in words; a replaced graphic stays in the Media Library).\n- A detail ticked \"Keep the website's version\" on an event is never touched, a change\n  made on one side only behaves as before, and conflicts already waiting are settled at\n  the next check.\n\nHelp tab and AI prompts updated in the same version. 12 new Playground tests; the whole\nsuite passes (372). Not yet released.",
-  "date": "2026-12-20T01:33:56Z"
+  "version": "0.24.0",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.24.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "e464f2784f95494caa023a9a267b43cbe0c04d588caf810372c877f601008183",
+  "signature": "yskaBE2NPMqFdJZbPR9r7D+OHr6SdonQFe3SpqcWFRfJxBxg0Iwq2s5tG/4EKlhP4EJs7FqqUgp1Z7SCo9E2Cw==",
+  "notes": "TCC Website 0.24.0: fill empty on-site venues and link Trinity Talk reading titles\n\nUse the saved church venue only for an unlocked, on-site room booking without a location. Check every supplied date on a shared event. Keep native title links on book and home listings, including focus after Show more.",
+  "date": "2026-12-23T06:31:47Z"
 }
