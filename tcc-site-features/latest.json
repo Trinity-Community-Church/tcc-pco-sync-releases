@@ -1,8 +1,8 @@
 {
-  "version": "0.24.0",
-  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.24.0/tcc-site-features/tcc-site-features.zip",
-  "sha256": "e464f2784f95494caa023a9a267b43cbe0c04d588caf810372c877f601008183",
-  "signature": "yskaBE2NPMqFdJZbPR9r7D+OHr6SdonQFe3SpqcWFRfJxBxg0Iwq2s5tG/4EKlhP4EJs7FqqUgp1Z7SCo9E2Cw==",
-  "notes": "TCC Website 0.24.0: fill empty on-site venues and link Trinity Talk reading titles\n\nUse the saved church venue only for an unlocked, on-site room booking without a location. Check every supplied date on a shared event. Keep native title links on book and home listings, including focus after Show more.",
-  "date": "2026-12-23T06:31:47Z"
+  "version": "0.25.0",
+  "download": "https://raw.githubusercontent.com/Trinity-Community-Church/tcc-pco-sync-releases/site-features-v0.25.0/tcc-site-features/tcc-site-features.zip",
+  "sha256": "5aa91d59510febe91ced006985eed441a18c5891201685079cbaddb75b6e3ba5",
+  "signature": "JU8tBigqNy1qYqbZQ4TzpHM9qNeOKigDD/eF5jn567kpoj6QX0ONGvWjPMtpeDSWndk496748KAmbqH0WvZ7Aw==",
+  "notes": "TCC Website 0.25.0: safer search, more private Missions map, lighter pages\n\n- Search: words typed in square brackets are now always shown as plain text. Questions (\"where to park?\") and words with an apostrophe find what they should, and results with several matching words are highlighted properly.\n- Missions map: a partner shown as a town or region no longer carries an exact spot, and changes show for visitors straight away.\n- Planning Center: a check and a button can no longer change events at the same time, buttons and videos on event pages stay put, and an event that comes back keeps its page.\n- Sermons: a password-protected sermon no longer plays its recording.\n- Events: lists are up to date right after a save, and directions work for places with an apostrophe or \"&\".\n- Every page is a little lighter to download, the Sermons page most of all.",
+  "date": "2026-12-25T13:27:49Z"
 }
